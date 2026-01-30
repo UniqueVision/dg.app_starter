@@ -1,5 +1,15 @@
 # アプリのテンプレート集
 
+ハッカソンでそのまま使えるアプリのテンプレート集です。
+
+## テンプレート一覧
+
+| テンプレート | Frontend | Backend | DB / ORM | Storage |
+|-------------|----------|---------|----------|---------|
+| `react_hono_postgres` | React 19, TanStack Router/Query, tRPC, Vite | Hono, Bun | PostgreSQL / Drizzle | MinIO |
+| `vue_hono_postgres` | Vue 3, Vue Router, Pinia, VeeValidate, Vite | Hono, Node.js | PostgreSQL / Kysely | MinIO |
+| `vue_rails_postgres` | Vue 3, Vue Router, Pinia, VeeValidate, Vite | Rails 8, Puma | PostgreSQL / ActiveRecord | MinIO |
+
 ## 導入方法
 
 ```sh
