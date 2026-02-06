@@ -87,6 +87,7 @@ services:
       - "localhost:host-gateway"
     networks:
       - app_network
+    command: sh -c "npm run migrate && npm run db:seed && npm run dev"
     depends_on:
       postgres:
         condition: service_healthy

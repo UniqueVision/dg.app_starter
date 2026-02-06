@@ -6,6 +6,7 @@
     "build": "tsc",
     "start": "node dist/index.js",
     "migrate": "tsx src/db/migrate.ts",
+    "db:seed": "tsx src/db/seed.ts",
     "migrate:down": "tsx src/db/migrate.ts down",
     "migrate:make": "kysely migrate:make",
     "migrate:latest": "kysely migrate:latest",

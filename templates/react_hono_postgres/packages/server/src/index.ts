@@ -4,7 +4,6 @@ import { trpcServer } from "@hono/trpc-server";
 import { appRouter } from "./routers/index";
 import { createContext } from "./lib/context";
 import { logger } from "hono/logger";
-import { runMigrations } from "./db/migrate";
 import { auth } from "./lib/auth";
 
 type Bindings = {
@@ -50,8 +49,5 @@ app.get("/", (c) => {
 app.get(`${BASE_PATH}/healthCheck`, (c) => {
   return c.text("OK");
 });
-
-// Run migrations on startup
-await runMigrations();
 
 export default app;

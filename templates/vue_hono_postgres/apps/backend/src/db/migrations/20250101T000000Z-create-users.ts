@@ -22,18 +22,6 @@ export async function up(db: Kysely<any>): Promise<void> {
     .on('users')
     .column('email')
     .execute()
-
-  // Insert initial data with demo accounts
-  // Password for all accounts: password123
-  const passwordHash = '$2b$10$TIMlZeMFkb9hYdp8EtHPTutZ/vXQEHG.CyAoJ/GF/W7LXS103hltS'
-
-  await db
-    .insertInto('users')
-    .values([
-      { name: 'Test User 1', email: 'test1@example.com', password_hash: passwordHash, active: true },
-      { name: 'Test User 2', email: 'test2@example.com', password_hash: passwordHash, active: true }
-    ])
-    .execute()
 }
 
 export async function down(db: Kysely<any>): Promise<void> {

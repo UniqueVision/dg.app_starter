@@ -18,19 +18,6 @@ export async function up(db: Kysely<any>): Promise<void> {
     .on('items')
     .column('name')
     .execute()
-
-  // Insert initial data with demo items
-  await db
-    .insertInto('items')
-    .values([
-      { name: 'MacBook Pro' },
-      { name: 'iPhone 15' },
-      { name: 'iPad Air' },
-      { name: 'AirPods Pro' },
-      { name: 'Magic Mouse' },
-      { name: 'Studio Display' }
-    ])
-    .execute()
 }
 
 export async function down(db: Kysely<any>): Promise<void> {
