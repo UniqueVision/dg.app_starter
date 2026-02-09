@@ -21,11 +21,4 @@ ALTER TABLE "images" ADD CONSTRAINT "images_user_id_user_id_fk" FOREIGN KEY ("us
 CREATE INDEX "idx_images_file_key" ON "images" USING btree ("file_key");--> statement-breakpoint
 CREATE INDEX "idx_images_user_id" ON "images" USING btree ("user_id");--> statement-breakpoint
 CREATE INDEX "idx_images_created_at" ON "images" USING btree ("created_at");--> statement-breakpoint
-CREATE INDEX "idx_items_name" ON "items" USING btree ("name");--> statement-breakpoint
-INSERT INTO "items" ("name") VALUES
-  ('MacBook Pro'),
-  ('iPhone 15'),
-  ('iPad Air'),
-  ('AirPods Pro'),
-  ('Magic Mouse'),
-  ('Studio Display');
+CREATE INDEX "idx_items_name" ON "items" USING btree ("name");

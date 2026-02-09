@@ -14,6 +14,7 @@
     "dev:server": "bun run --filter @app/server dev",
     "db:generate": "bun run --filter @app/server db:generate",
     "db:migrate": "bun run --filter @app/server db:migrate",
+    "db:seed": "bun run --filter @app/server db:seed",
     "clean": "rm -rf node_modules packages/client/node_modules packages/server/node_modules bun.lock packages/client/bun.lock packages/server/bun.lock"
   }
 }

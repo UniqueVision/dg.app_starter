@@ -23,5 +23,5 @@ export MY_DIR=xxxx
 # 使用したいテンプレート名（vue_hono_postgres, react_hono_postgres, vue_rails_postgres から選択）
 export TARGET_TEMPLATE=xxxx
 
-npx giget gh:UniqueVision/sc.app_template/templates/$TARGET_TEMPLATE $MY_DIR
+npx giget gh:UniqueVision/dg.app_starter/templates/$TARGET_TEMPLATE $MY_DIR
 ```
